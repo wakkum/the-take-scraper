@@ -1,5 +1,43 @@
 [
   {
+    "episode_title": "Brief: Gaza baby delivered after mother killed, will new Israeli government change anything?",
+    "published_date": "Sun, 13 Dec 2026 08:10:39 +0000",
+    "episode_url": "https://aj.audio/TheTakePodcast",
+    "guests": [
+      {
+        "name": "Tareq Abu Azzoum",
+        "affiliation": "Al Jazeera",
+        "bio": "Correspondent"
+      },
+      {
+        "name": "Hani Mahmoud",
+        "affiliation": "Al Jazeera",
+        "bio": "Correspondent"
+      },
+      {
+        "name": "Hind Khoudary",
+        "affiliation": "Al Jazeera",
+        "bio": "Correspondent"
+      }
+    ],
+    "hosts": [
+      "Malika Bilal"
+    ],
+    "producers": [
+      "David Enders",
+      "Alex Roldan",
+      "Adam Abou-Gad",
+      "Alexandra Locke"
+    ],
+    "tags": [
+      "Gaza",
+      "Israel",
+      "Palestinians",
+      "Conflict",
+      "Middle East"
+    ]
+  },
+  {
     "episode_title": "Brief: Gaza stabilization force could deploy by February, Israeli settlers attack churches",
     "published_date": "Sun, 06 Dec 2026 10:31:56 +0000",
     "episode_url": "https://aj.audio/TheTakePodcast",
